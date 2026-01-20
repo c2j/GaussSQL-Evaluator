@@ -1,0 +1,3 @@
+[submodule "lib/ogsql"]
+	path = lib/ogsql
+	url = https://github.com/c2j/ogsql4java.git
